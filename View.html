@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" >
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Preview Card</title>
+
+     <link rel="stylesheet" href="./src/styles/main-container.css">
+     <link rel="stylesheet" href="./src/styles/foto-part.css">
+     <link rel="stylesheet" href="./src/styles/description-part.css">
+      <link rel="stylesheet" href="./src/styles/autor-part.css">
+   <!-- 
+      -->
+   <link href=
+    "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap"
+    rel="stylesheet"
+    >
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    
+  </head>
+  <body>
+    
+    <div id="root"></div>
+    
+    <script src="https://unpkg.com/supersimpledev/react.js"></script>
+    <script src="https://unpkg.com/supersimpledev/react-dom.js"></script>
+
+    <script src="https://unpkg.com/supersimpledev/babel.js"></script>
+    <script src="src/components/FotoPart.jsx" type="text/babel"></script> 
+   <script src="src/components/DescriptionPart.jsx" type="text/babel"></script> 
+    <script src="src/components/AutorPart.jsx" type="text/babel"></script>
+   
+
+    <script type="text/babel">
+      
+
+
+       function App()
+       {
+       
+     return(
+           <main className={`main-container`}>
+             <FotoPart imgLink="./images/image-equilibrium.jpg"
+                       iconViewLink="./images/icon-view.svg"/> 
+             <DescriptionPart ethereumLink="./images/icon-ethereum.svg"  
+                              clockLink="./images/icon-clock.svg"/> 
+             <AutorPart avatarLink="./images/image-avatar.png"/>       
+           </main>
+           
+           ) 
+  
+         
+         
+       }
+      const container = document.querySelector('#root');
+      ReactDOM.createRoot(container).render(<App />);
+    </script>
+  </body>
+</html>
