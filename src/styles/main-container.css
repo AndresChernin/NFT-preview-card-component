@@ -1,0 +1,118 @@
+
+:root{
+    /*-----------colors ----------------*/
+          
+          --body-bg-color: hsl(217, 54%, 11%) ;
+          --card-bg-color:hsl(216, 50%, 16%);
+          --line-color: hsl(215, 32%, 27%);
+          --h1-white-color: hsl(0, 0%, 100%);
+          --h2-cyan-color: hsl(178, 100%, 50%);
+          --p-blue-color: hsl(215, 51%, 70%);
+    /*-------------padding-and-gap-----------*/
+    --universal-padding:20px;
+    --gap--padding-bottom:30px;
+   
+   
+    /*-----------sizes--------------------*/
+    --size-of-p:16px;
+    --size-of-h2:16px;
+    --size-of-h1:22px;
+}
+html{
+    min-height: 100vh;
+    
+}
+body{
+    margin:0;
+    padding:0;
+    min-height: 100vh;
+    background-color: var(--body-bg-color);  
+    
+    height:auto;
+    
+    
+    display:flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    align-items: center;
+    font-family: "Outfit", sans-serif;
+   
+    padding-bottom: 30px;
+    padding-top:30px;  
+}
+
+
+#root{
+    min-height:100vh;
+    
+    margin:0;
+    padding:0;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.main-container{
+   
+    width:min(350px,90vw);
+    height:auto;
+     position:relative;
+     border-radius: 20px;
+    box-sizing: border-box;
+    background-color: var(--card-bg-color);
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+      
+}
+h1{
+    color:var(--h1-white-color);
+    font-size: var(--size-of-h1);
+    font-weight: 600;
+    padding:0;
+    margin:0;
+}
+h2{
+    color:var(--h2-cyan-color);
+    font-size: var(--size-of-h2);
+    font-weight: 600;
+    padding-top:0;
+}
+
+p,span{
+    color: var(--p-blue-color);
+    font-size: var(--size-of-p);
+    font-weight: 300;
+    padding-bottom: 0;
+}
+span{
+    color:var(--h1-white-color);
+    padding-left:10px;
+}
+h1:hover,span:hover{
+    cursor:pointer;
+    color: var(--h2-cyan-color);
+}
+h1,h2,p{
+    margin:0;
+    padding:0;
+}
+.gray-text{
+    color:var(--hell-gray-color);
+    padding:0;
+    margin:0;
+}
+.fat-text{
+    font-weight: 600;
+    font-size:40px;
+    padding:0;
+    margin:0;
+}
+.big-title-text{
+    font-size: 50px;
+    font-weight: 550;
+}

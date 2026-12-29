@@ -1,0 +1,27 @@
+.autor-part{
+    width:100%;
+    padding:var(--universal-padding);
+    box-sizing: border-box;
+}
+.autor-part-inner-container{
+    
+    width:100%;
+    padding:0;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    gap:20px;
+}
+.avatar-container{
+    height:40px;
+    border-radius: 50%;
+    border:2px solid white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.avatar-class{
+    height:40px;
+    
+
+}

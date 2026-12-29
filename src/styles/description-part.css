@@ -1,0 +1,44 @@
+.description-part{
+    
+    width:100%;
+    box-sizing: border-box;
+    
+    padding:var(--universal-padding);
+    padding-bottom: 0;    
+    
+    
+}
+.description-part-inner-container{
+    
+    padding-bottom:var(--universal-padding);
+    width:100%;
+    box-sizing: border-box;
+    border-bottom: 1.5px solid var(--line-color);
+    display:flex;
+    flex-direction: column;
+    gap:var(--universal-padding);
+}
+.description-part-inner-container p {
+    line-height: 1.75;
+}
+
+.ethereum-days-left-part{
+    padding-top: 0;
+    
+    width:100%;
+    box-sizing: border-box;
+    
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ethereum-days-left-part div{
+    display:flex;
+    align-items: center;
+    gap:7.5px;
+}
+.ethereum-class{
+    
+    height: calc(var(--size-of-h2)*1.5);
+    width:auto;
+}
